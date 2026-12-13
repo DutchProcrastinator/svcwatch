@@ -1,11 +1,12 @@
 # HANDOFF
 
 ## Completed
-- Scaffolded project continuity docs and initialized the Git repository.
+- Unit discovery and status collection in `svcwatch.py`; `python3 svcwatch.py` prints a
+  plain-text report. Checked against `systemctl status`.
 
 ## Current State
-- Clean working tree on `main`, local only (no remote). No code yet.
+- On `main`, pushed to the public GitHub repository `origin`. No curses UI yet.
 
 ## Next Step
-- Write the unit discovery and status collection in `svcwatch.py` (task 1 in `TASKS.md`).
-- Files: `svcwatch.py` (new), then `README.md` for usage.
+- Draw the curses grid (task 1 in `TASKS.md`) on top of `collect()`.
+- Files: `svcwatch.py`, then `README.md`.
