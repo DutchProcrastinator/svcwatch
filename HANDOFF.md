@@ -1,12 +1,12 @@
 # HANDOFF
 
 ## Completed
-- Unit discovery and status collection in `svcwatch.py`; `python3 svcwatch.py` prints a
-  plain-text report. Checked against `systemctl status`.
+- First milestone: `svcwatch` dashboard, `--once` report, tests, `~/.local/bin` link.
 
 ## Current State
-- On `main`, pushed to the public GitHub repository `origin`. No curses UI yet.
+- On `main`, pushed to `origin` (public GitHub repository).
+- Checked in tmux only, not yet by eye in the desktop terminal.
 
 ## Next Step
-- Draw the curses grid (task 1 in `TASKS.md`) on top of `collect()`.
-- Files: `svcwatch.py`, then `README.md`.
+- Act on feedback from daily use.
+- Files: `svcwatch.py`, `test_svcwatch.py`.
