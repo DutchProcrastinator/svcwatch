@@ -2,6 +2,8 @@
 
 A full-screen, view-only terminal dashboard for your custom systemd services.
 
+![svcwatch with example services](docs/screenshot.png)
+
 ## Features
 - Panes with status and recent logs for failed, busy and running services, failed first
 - User and system (`[sys]`) services; stopped ones are named on one line
